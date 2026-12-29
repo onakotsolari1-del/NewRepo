@@ -361,3 +361,15 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Python / Jupyter (denna uppgift)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.bak
+
+# Lokala miljöfiler (om de dyker upp)
+.env
+.env.*
