@@ -4,7 +4,7 @@ Individuell inlämningsuppgift (G och VG): analys av registrerad försäljning
 i AdventureWorks2025 med SQL Server och Jupyter Notebook.
 
 ## Innehåll
-- `Sales - Prouct.ipynb` – huvudnotebook (program + rapport): databasbeskrivning,
+- `Sales_Product.ipynb` – huvudnotebook (program + rapport): databasbeskrivning,
   analyserna 1–3, resultatkontroller, indexering samt VG-rapportfunktion
   och periodjämförelse
 - `README.md` – köranvisningar
@@ -20,7 +20,7 @@ i AdventureWorks2025 med SQL Server och Jupyter Notebook.
   - matplotlib
 
 ## Lokal anslutning och körning
-1. Öppna `Sales - Prouct.ipynb` i VS Code eller Jupyter.
+1. Öppna `Sales_Product.ipynb` i VS Code eller Jupyter.
 2. I första kodcellen fyll i:
    - `server` (utan port i samma fält)
    - `port` om det behövs (annars `None`)
