@@ -18,6 +18,8 @@ i AdventureWorks2025 med SQL Server och Jupyter Notebook.
   - pandas
   - numpy
   - matplotlib
+  - jinja2 (för formaterade tabeller i pandas)
+
 
 ## Lokal anslutning och körning
 1. Öppna `Sales_Product.ipynb` i VS Code eller Jupyter.
